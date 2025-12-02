@@ -1,0 +1,15 @@
+# Install numpy first to avoid binary incompatibility issues
+numpy>=1.19.0,<2.0.0
+opencv-python>=4.5.0
+ultralytics>=8.0.0
+flask>=2.0.0
+
+# Note: If you encounter numpy.dtype size mismatch errors with simplejpeg (from picamera2),
+# this is a binary incompatibility. Fix it by:
+# 1. Uninstall and reinstall numpy first:
+#    pip3 install --break-system-packages --force-reinstall --no-cache-dir numpy
+# 2. Then reinstall simplejpeg (comes with picamera2):
+#    pip3 install --break-system-packages --force-reinstall --no-cache-dir simplejpeg
+# 3. Finally reinstall other packages:
+#    pip3 install --break-system-packages --force-reinstall -r requirements.txt
+
